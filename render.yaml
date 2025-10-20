@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: crms-telegram-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python crmsbot.py
+    envVars:
+      - key: BOT_A_TOKEN
+        value: "8026924012:AAFkVrYUFOGI_Ht3szQkgr4QOJkBJJSARjQ"
+      - key: BOT_B_TOKEN
+        value: "8264692714:AAFwZrOnKA_YlYaeIiGNtTJxdwjkmlyx1qk"
+      - key: BOT_B_CHAT_ID
+        value: "1986707538"
